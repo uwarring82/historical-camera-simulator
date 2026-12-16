@@ -67,6 +67,10 @@ Sensitivity acts on relative linear-light exposure. Stock-specific RMS density v
 - [Privacy, rights & deployment](docs/privacy-rights.md)
 - [Known limitations](docs/known-limitations.md)
 
+## Related
+
+[Human Vision Model](https://github.com/uwarring82/human-vision-model) is a research prototype proposed for studying what a photographer sees on a focusing screen ([issue #6](https://github.com/uwarring82/historical-camera-simulator/issues/6)); the simulator does not use it yet.
+
 ## License
 
 Original code and interface artwork use the **MIT** license. The bundled Fronalpstock photograph by Hannes Röst and its derivatives use **CC BY-SA 3.0**. See the [asset register](docs/asset-register.md). Historical names and third-party trademarks remain those of their owners. The source links provided in documents are citations, **not** relicensed material. Bundled collection photographs, including NASA lunar frames, carry the image-specific attribution and terms listed in each camera record.
